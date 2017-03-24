@@ -1,8 +1,8 @@
 # Welcome to Zone Racing Game
 _____________________________________________________________________________________________________________________
-**Game name:** racing car
+**Game name:** Zone Racing Game
 
-**Team member:** roni molla,Manase Michael Mhando
+**Team member:** Roni molla,Manase Michael Mhando
 
 **Overview screens and flow**
 
