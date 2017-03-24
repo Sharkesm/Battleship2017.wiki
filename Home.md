@@ -17,7 +17,7 @@ The racing car game is a PC arcade game with high level of graphic quality and c
 
 **Basic game screen design**
 1. Main screen design 
-[[images/gameflow.png]]
+[[images/mainscreen.png]]
 
 2. Players can select single or multiple mode to start playing the game. 
 [[images/mode.jpg]]
@@ -35,7 +35,7 @@ The racing car game is a PC arcade game with high level of graphic quality and c
 [[images/racing.jpg]]
 
 7. Players will be able to view current score sheet once they are done racing. 
-[[images/settings.jpg]]
+[[images/current score.png]]
 
   
 
