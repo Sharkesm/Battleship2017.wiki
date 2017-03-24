@@ -20,19 +20,22 @@ The racing car game is a PC arcade game with high level of graphic quality and c
 [[images/gameflow.png]]
 
 2. Players can select single or multiple mode to start playing the game. 
-[[images/gameflow.png]]
+[[images/mode.jpg]]
 
-3. Players can view whole score sheet 
-[[images/gameflow.png]]
+3. Players will be able to pick interesting cars. 
+[[images/car selection.jpeg]]
 
-4. Players can set personal configuration based on personal interest to tune either car performance, car shifting mode and other driving configurations. 
-[[images/gameflow.png]]
+4. Players can view whole score sheet 
+[[images/history score.png]]
 
-5. Racing screenplay 
-[[images/gameflow.png]]
+5. Players can set personal configuration based on personal interest to tune either car performance, car shifting mode and other driving configurations. 
+[[images/setting.png]]
 
-6. Players will be able to view current score sheet once they are done racing. 
-[[images/gameflow.png]]
+6. Racing screenplay 
+[[images/racing.jpg]]
+
+7. Players will be able to view current score sheet once they are done racing. 
+[[images/settings.jpg]]
 
   
 
