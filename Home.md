@@ -37,5 +37,14 @@ The racing car game is a PC arcade game with high level of graphic quality and c
 7. Players will be able to view current score sheet once they are done racing. 
 [[images/current score.png]]
 
-  
+
+
+##   Game play
+1.  There is a map in the game. By this map player can see his/her car and opponent car for this reason player can guess        the distance his/her car between others.
+2.  At the beginning of the game there is a countdown, then the game start.at the beginning when the player pressing the accelerator. Pressing accelerator determine good, bad and perfect launch by looking RPM meter.
+3. Car handling is control automatically.
+4. Only speed will depend on the player.
+5. By looking RPM meter player can observe when to press the shift button. This changes gear if it is pressed within the green part of the RPM meter then it will have perfect shift, blue part good shift, anywhere else is bad shift. Obviously perfect has highest speed and so on.
+6. Game will be finish when the line is crossed.
+
 
