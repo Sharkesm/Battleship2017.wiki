@@ -48,3 +48,33 @@ The racing car game is a PC arcade game with high level of graphic quality and c
 6. Game will be finish when the line is crossed.
 
 
+
+## User Interface
+
+1. Map will show on the left screen.
+2. At the beginning an accelerator button will appear on the right corner.
+3. The RPM meter can be seen on the bottom right corner.
+4. Green part of RPM meter continuously changes as per green based on shifting. 
+5. Top left players position are display by name.
+6. Top right it will show laps counter and time laps.
+7. Visual-player’s car can see by third person view, others cars near the player can also be seen.
+8. Result will be displayed with time taken, distance covered and final player position.
+
+
+##  Asset
+### Image
+1. High resolution car pictures.
+2. Map
+3. Background racing track
+4. At the end the player comes out
+
+
+### Audio
+1. Background music when the app is started
+2. Count down sound
+3. Start whistle
+4. Car accelerator sound
+5. Shifting sound
+6. Finishing sound
+
+
