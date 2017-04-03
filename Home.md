@@ -1,6 +1,6 @@
-# Welcome to Zone Racing Game
+# Welcome to Battleship Game
 _____________________________________________________________________________________________________________________
-**Game name:** Zone Racing Game
+**Game name:** Battleship Game
 
 **Team member:** Roni molla,Manase Michael Mhando
 
