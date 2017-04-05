@@ -1,4 +1,4 @@
-#Coding Standard
+# Coding Standard
 ___________________________________________________________
 
 This project has a standard coding style to draw attention and provide easy way to make other developers to understand the flow of the logic behind the game and structure. The following below are the rules to guide whomever wants to provide contribution to this project. ** Do not go against the rules or else no contribution will be accepted**. 
