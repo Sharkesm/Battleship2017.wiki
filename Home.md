@@ -2,7 +2,7 @@
 _____________________________________________________________________________________________________________________
 **Game name:** Battleship Game
 
-**Team member:** Roni molla,Manase Michael Mhando
+**Team member:** Roni molla,Manase Michael Mhando, Muhammad Hafiz Radzali, Mohammad Abdurezza Zakaria
 
 **Overview screens and flow**
 
