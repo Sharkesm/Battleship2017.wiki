@@ -26,7 +26,7 @@ Kind of AI player that only tries to shoot and kill once it has locks an enemy s
 
 Kind of AI player that determines ship locations and try to shoot at certain direction with a purpose of destroying the other ships.
 
-**SeaGridAdapter.cs: **
+**SeaGridAdapter.cs:**
 allows for the change in a sea grid view. After each turn the grid display changes and it is controlled by this function. 
 
 **Ship.cs:**
