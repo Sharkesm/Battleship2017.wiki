@@ -8,34 +8,13 @@ ________________________________________________________________________________
 
 Battleship is a PC game where 2 players compete against each other in a luck/strategy based game. The main goal of the game is to sink all the ships on the opponent board. The players first place their different type of ships on the board to different grid before the start of the game. Each player have a turn to put a "pin" to destroy the part of the ship.
 
+
+In terms of visual, the game have the view of modern warfare style in order to feel the tension of the environment by sticking the realistic sense of war battleships. On top of that, the sea wave soundtrack will be there to affix the beauty of the game as the story itself revolves in the romance of the two ships.
+
 # **Game design flow**
 
 
 [[images/gameflow.png]]
-
-
-**Basic game screen design**
-1. Main screen design 
-[[images/mainscreen.png]]
-
-2. Players can select single or multiple mode to start playing the game. 
-[[images/mode.jpg]]
-
-3. Players will be able to pick interesting cars. 
-[[images/car selection.jpeg]]
-
-4. Players can view whole score sheet 
-[[images/history score.png]]
-
-5. Players can set personal configuration based on personal interest to tune either car performance, car shifting mode and other driving configurations. 
-[[images/setting.png]]
-
-6. Racing screenplay 
-[[images/racing.jpg]]
-
-7. Players will be able to view current score sheet once they are done racing. 
-[[images/current score.png]]
-
 
 
 ##   Game play
@@ -51,6 +30,21 @@ Battleship is a PC game where 2 players compete against each other in a luck/str
 5. By looking RPM meter player can observe when to press the shift button. This changes gear if it is pressed within the green part of the RPM meter then it will have perfect shift, blue part good shift, anywhere else is bad shift. Obviously perfect has highest speed and so on.
 6. Game will be finish when the line is crossed.
 
+##    Functionalities
+1.  User's can deploy ships 
+2.  User's can execute 
+3.  User's can pick different level difficulty 
+4.  User's can preview end result 
+5.  User's can preview real time damages 
+6.  User's can pick a slot at the beginning  
+7.  User can exit game 
+8.  User can preview live tile view grid 
+9.  The game can store different kind of ships on run time
+10.  User can interact with the game using specified keys and required peripherals 
+11.  User can preview game menu 
+12.  User can observe other players deplomyment phase
+13.  Game has to provide detailed result of high scores
+14.  Ships can contain the following properties size, number of hits, current location
 
 
 ## User Interface
