@@ -39,6 +39,11 @@ Battleship is a PC game where 2 players compete against each other in a luck/str
 
 
 ##   Game play
+
+1. The game is played on a board where the players' fleet of ships are placed. The location of the opponents' ships are hidden from the player and players are given turn to mark/shoot a grid. When a ship is hit, the location will be marked with an **O** while a miss location will be mark with an **X**.
+
+
+
 1.  There is a map in the game. By this map player can see his/her car and opponent car for this reason player can guess        the distance his/her car between others.
 2.  At the beginning of the game there is a countdown, then the game start.at the beginning when the player pressing the accelerator. Pressing accelerator determine good, bad and perfect launch by looking RPM meter.
 3. Car handling is control automatically.
