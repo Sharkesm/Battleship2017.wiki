@@ -6,8 +6,7 @@ ________________________________________________________________________________
 
 **Overview screens and flow**
 
-The racing car game is a PC arcade game with high level of graphic quality and can supports multiple players at once. Main purpose why this game exists is to allow people of all kind of age to have fun competing against one another each in a racing world and feel the vibe driving cool cars. The game design follows the actual procedures required for an individual to be driver in racing world where by individuals select preferable racing car and compete with there partners.
-
+Battleship is a PC game where 2 players compete against each other in a luck/strategy based game. The main goal of the game is to sink all the ships on the opponent board. The players first place their different type of ships on the board to different grid before the start of the game. Each player have a turn to put a "pin" to destroy the part of the ship.
 
 # **Game design flow**
 
