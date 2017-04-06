@@ -25,6 +25,17 @@ Kind of AI player that only tries to shoot and kill once it has locks an enemy s
 **AIHardPlayer.cs  :**  
 
 Kind of AI player that determines ship locations and try to shoot at certain direction with a purpose of destroying the other ships.
+## SeaGridAdapter.cs 
+allows for the change in a sea grid view. After each turn the grid display changes and it is controlled by this function. 
+
+## Ship.cs
+contains the properties of the ship stored within this function. The properties such as name, size, number of hits taken, location etc.
+## Shipname.cs
+ stores the name of the different type of ships.
+## Tile.cs
+it is location on the grid, it can be occupied by the ship or can be left empty.
+## Tileview.cs
+ enables the player to see his board from above. It is changed every turn by the sea grid adapter. 
 
 ## Source Directory
 
@@ -39,6 +50,8 @@ Battle phase is handled by this controller in order to allow player's to make at
 **DeploymentController.cs :**  
 
 Main controller that maintains and observes player's actions during deployment phase.
+
+
 
 
 
