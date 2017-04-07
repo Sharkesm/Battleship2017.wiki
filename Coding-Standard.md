@@ -8,7 +8,7 @@ This project has a standard coding style to draw attention and provide easy way 
 ## Rules
 + No unused variables 
 + Provide semicolons at the end of the code
-+ Provide free space after keywords **if (condition) { ... } **
++ Provide free space after keywords **if (condition) { ... }**
 + Always remember to handle errors to avoid program to crush 
 + Provide function/method description on top 
 + 2 spaces for indentation 
@@ -19,7 +19,7 @@ This project has a standard coding style to draw attention and provide easy way 
 + Always prefix private variables with **_** at the beginning
 + Use **//** for commenting 
 + It's acceptable to use **?: Operator** for inline condition
-+ Do not use any special character while defining variables eg: $ or \ except _
++ Do not use any special character while defining variables eg: **$** or **\** except **_**
 + Enclosed statements should be indented four more spaces
 + Left curly brace on if conditions should be at the end of the line that begins the compound statement 
 + Right curly brace on if conditions should be begin as a new line
