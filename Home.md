@@ -14,7 +14,7 @@ In terms of visual, the game have the view of modern warfare style in order to f
 # **Game design flow**
 
 
-[[images/Battleships.png]]
+[[images/Battleships.jpg]]
 
 
 ##   Game play
