@@ -48,6 +48,11 @@ After the ships have been positioned, the game proceeds in a series of rounds. I
 13.  Game has to provide detailed result of high scores
 14.  Ships can contain the following properties size, number of hits, current location
 
+## Individual Features
+Manase Michael 
+- User names can be in different length  
+- Nothing
+
 
 ## User Interface
 
