@@ -12,11 +12,6 @@
 
 •	When score is clicked, it displays the top 10 players on the top right Conner
 
-•	When play is clicked, it takes the users to a grid and slows the ships on the sides and user can his/her ships on 
-        the grid.
 
-•	When play bottom on the right corner is clicked the game starts.
 
-•	The player can click on the grid and if the player hits a ship the coordinate turns red and if not it will turn 
-      blue.
 
