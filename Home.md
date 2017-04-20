@@ -19,16 +19,18 @@ In terms of visual, the game have the view of modern warfare style in order to f
 
 ##   Game play
 
-1. The game is played on a board where the players' fleet of ships are placed. The location of the opponents' ships are hidden from the player and players are given turn to mark/shoot a grid. When a ship is hit, the location will be marked with an **O** while a miss location will be mark with an **X**.
+The game is played on a board where the players' fleet of ships are placed. The location of the opponents' ships are hidden from the player and players are given turn to mark/shoot a grid. When a ship is hit, the location will be marked with an **O** while a miss location will be mark with an **X**.
 
 
 
-1.  There is a map in the game. By this map player can see his/her car and opponent car for this reason player can guess        the distance his/her car between others.
-2.  At the beginning of the game there is a countdown, then the game start.at the beginning when the player pressing the accelerator. Pressing accelerator determine good, bad and perfect launch by looking RPM meter.
-3. Car handling is control automatically.
-4. Only speed will depend on the player.
-5. By looking RPM meter player can observe when to press the shift button. This changes gear if it is pressed within the green part of the RPM meter then it will have perfect shift, blue part good shift, anywhere else is bad shift. Obviously perfect has highest speed and so on.
-6. Game will be finish when the line is crossed.
+To be more specific, It is played on ruled grids (paper or board) on which the players' fleets of ships (including battleships) are marked. The locations of the fleet are concealed from the other player. Players alternate turns calling "shots" at the other player's ships, and the objective of the game is to destroy the opposing player's fleet.
+
+The game is played on four grids, two for each player. The grids are typically square – usually 10×10 – and the individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records their own shots.
+
+Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap (i.e., only one ship can occupy any given square in the grid). The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
+
+After the ships have been positioned, the game proceeds in a series of rounds. In each round, each player takes a turn to announce a target square in the opponent's grid which is to be shot at. The opponent announces whether or not the square is occupied by a ship, and if it is a "miss", the player marks their primary grid with a white peg; if a "hit" they mark this on their own primary grid with a red peg. The attacking player notes the hit or miss on their own "tracking" grid with the appropriate color peg (red for "hit", white for "miss"), in order to build up a picture of the opponent's fleet. When all of the squares of a ship have been hit, the ship is sunk, and the ship's owner announces this (e.g. "You sank my battleship!"). If all of a player's ships have been sunk, the game is over and their opponent wins.
+
 
 ##    Functionalities
 1.  User's can deploy ships 
