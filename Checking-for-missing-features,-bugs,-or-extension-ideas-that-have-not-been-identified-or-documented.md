@@ -1,7 +1,7 @@
 
 
 ## C# version
-1 Manase
+## Manase
 
 •	After convert the VB code to C# it shows some c# syntax error
 
