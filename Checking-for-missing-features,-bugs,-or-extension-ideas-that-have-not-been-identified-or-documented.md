@@ -1,9 +1,13 @@
 
 
 ## C# version
+- Manase
 •	After convert the VB code to C# it shows some c# syntax error
 
 •	After fixing the syntax error the play bottom is not working.
+
+•	Location of ship does not according to the locations where users clicked at
+
 
 •	Wrong assignment for both directions arrows
 
@@ -13,7 +17,6 @@
 
 •	Play icon disappear due to clicking the board tile
 
-•	Location of ship does not according to the locations where users clicked at
 
 •	Shot increased when click same hit end tile
 
