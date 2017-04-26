@@ -50,8 +50,8 @@ After the ships have been positioned, the game proceeds in a series of rounds. I
 
 ## Individual Features
 Manase Michael 
-- User names can be in different length  
-- Nothing
+- Mute and Un mute feature  
+- Background music change in different modes.
 
 
 ## User Interface
