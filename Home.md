@@ -55,7 +55,7 @@ Manase Michael
 
 Mohamad Abdurezza
 - Changing the background during the game by pressing P
-- Fullscreen by pressing F
+- Fullscreen by pressing the button '9' or '10'
 
 ## User Interface
 
