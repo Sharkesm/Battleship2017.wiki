@@ -53,6 +53,9 @@ Manase Michael
 - Mute and Un mute feature  
 - Background music change in different modes.
 
+Mohamad Abdurezza
+- Changing the background during the game by pressing P
+- Fullscreen by pressing F
 
 ## User Interface
 
